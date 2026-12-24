@@ -1,87 +1,140 @@
 # Driver Drowsiness Detection System
 
-A computer vision and machine learning project focused on detecting driver drowsiness using facial features and eye-related measurements.
+A computer vision-based project that aims to detect signs of driver drowsiness through facial landmarks, eye behaviour, and personalised analysis.
 
-## About the Project
+The system is being developed to support real-time camera-based monitoring, with the goal of working on both laptop webcams and Android mobile cameras.
 
-Driver fatigue and drowsiness can affect a driver's attention and reaction time. This project aims to develop a detection system that analyses facial landmarks and eye behaviour to identify signs of drowsiness.
+## Project Overview
 
-The project is being developed with support for camera-based monitoring, including laptop webcam integration.
+Driver drowsiness can reduce attention, slow reaction time, and increase road safety risks.
 
-## Project Objectives
+This project explores how computer vision and machine learning techniques can be used to analyse facial features and eye movements to identify possible signs of drowsiness.
 
-- Detect eye states using facial landmarks.
-- Analyse Eye Aspect Ratio (EAR).
-- Monitor facial features associated with drowsiness.
+The current development focuses on dataset analysis, facial landmark detection, Eye Aspect Ratio (EAR), and the development of a camera-based detection application.
+
+## Objectives
+
+- Detect facial landmarks and monitor eye regions.
+- Calculate and analyse Eye Aspect Ratio (EAR).
+- Identify eye closure patterns and possible drowsiness indicators.
 - Explore personalised detection techniques.
-- Develop a camera-based detection application.
+- Develop a real-time camera-based monitoring application.
+- Extend the system towards Android mobile camera support.
 
-## Technologies Used
+## Technology Stack
 
-- Python
-- OpenCV
-- MediaPipe
-- NumPy
-- Pandas
-- Matplotlib
-- Streamlit
-- Computer Vision
-- Machine Learning
+| Technology | Purpose |
+|---|---|
+| Python | Core programming |
+| OpenCV | Image and video processing |
+| MediaPipe | Facial landmark detection |
+| NumPy | Numerical computation |
+| Pandas | Dataset and metadata analysis |
+| Matplotlib | Data visualisation |
+| Streamlit | Application interface |
+| Git and GitHub | Version control |
 
 ## Project Structure
 
 ```text
 Driver_Drowsiness_Final/
 │
-├── app/          # Application
-├── models/       # Face landmark model
-├── notebooks/    # Experiments and analysis
-├── reports/      # Dataset audits and reports
-├── src/          # Source code and algorithms
+├── app/
+│   └── app.py
 │
+├── models/
+│   ├── README.md
+│   └── face_landmarker.task
+│
+├── notebooks/
+│   └── environment_test.ipynb
+│
+├── reports/
+│   ├── Dataset inspection reports
+│   ├── Label audit reports
+│   └── EDA visualisations
+│
+├── src/
+│   ├── Dataset preprocessing
+│   ├── Facial landmark detection
+│   ├── EAR analysis
+│   └── Detection experiments
+│
+├── requirements.txt
+├── progress.md
 ├── .gitignore
-├── README.md
-└── progress.md
+└── README.md
 ```
 
-## Dataset and Preprocessing
+## Dataset and Data Analysis
 
-The project includes work on driver drowsiness datasets, including:
+Three datasets are being investigated:
 
-- MRL Eye Dataset
-- UTA-RLDD Dataset
-- NTHU-DDD Dataset
+1. **MRL Eye Dataset** – Eye images containing open-eye and closed-eye samples.
+2. **UTA-RLDD Dataset** – Driver images and videos associated with different alertness conditions.
+3. **NTHU-DDD Dataset** – Driver drowsiness detection dataset.
 
-Dataset inspection, preprocessing, metadata generation and quality audits have been performed.
+### Completed Dataset Inspection
 
-Original datasets and processed image collections are not included in this repository.
+- Inspected dataset structure and image readability.
+- Generated metadata for the MRL Eye Dataset.
+- Performed duplicate-image analysis.
+- Conducted label-quality audits.
+- Generated exploratory data analysis reports and visualisations.
 
-## Key Areas of Development
+The MRL metadata inspection identified 84,898 image entries, including 21,725 open-eye and 63,173 closed-eye entries.
 
-1. Dataset preprocessing and inspection.
-2. Exploratory Data Analysis.
-3. Facial landmark detection.
-4. Eye Aspect Ratio analysis.
-5. Drowsiness detection algorithms.
-6. Application development and testing.
+Original datasets and processed image collections are excluded from this repository.
 
-## Current Status
+## Detection Approach
 
-Project under active development.
+The planned detection workflow includes:
+
+1. Capture frames using a camera.
+2. Detect facial landmarks using MediaPipe.
+3. Extract eye-related landmarks.
+4. Calculate Eye Aspect Ratio (EAR).
+5. Analyse eye behaviour over consecutive frames.
+6. Identify possible drowsiness indicators.
+7. Generate an alert when configured detection conditions are met.
+
+Personalised calibration and machine-learning-based improvements are areas of ongoing development.
+
+## Current Development Status
+
+**Project is under active development.**
+
+| Component | Status |
+|---|---|
+| Dataset inspection | Completed |
+| Dataset quality audits | Completed |
+| MRL metadata generation | Completed |
+| Exploratory data analysis | Completed |
+| Facial landmark experiments | In progress |
+| Detection algorithm development | In progress |
+| Model training and evaluation | Pending |
+| Application improvements | In progress |
+| Android camera integration | Planned |
 
 ## Future Improvements
 
-- Improved personalised drowsiness detection.
+- Personalised drowsiness detection.
+- Improved detection accuracy and robustness.
 - Android mobile camera integration.
-- Real-time monitoring and alerts.
-- Improved model accuracy and performance.
+- Real-time audio and visual alerts.
+- Better performance under different lighting conditions.
+- Further model training and evaluation.
+
+## Limitations
+
+This project is an academic prototype under development. It is not a certified driver safety system and should not be relied upon as a replacement for driver attention or established vehicle safety features.
 
 ## Author
 
 **Rishabh Tiwari**
 
-GitHub: https://github.com/wth-rishabh
+- GitHub: https://github.com/wth-rishabh
 
 ---
 
-*This project is developed for academic and learning purposes.*
+*Developed for academic and learning purposes as part of MSc Mathematics in Artificial Intelligence and Data Science.*
