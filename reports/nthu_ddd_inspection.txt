@@ -1,0 +1,16 @@
+﻿NTHU-DDD dataset inspection
+Inspection date: 2026-10-27
+Dataset folder: C:\Users\rishabh\OneDrive\Documents\Driver_Drowsiness_Project\data\original\nthu-ddd\archive\NTHU-DDD
+Method: recursive file and folder listing; image decode check using Windows System.Drawing (Pillow/Python are unavailable). No files were extracted or changed.
+Class drowsy: 9000 JPG/JPEG/PNG images; 9000 total files.
+Class notdrowsy: 9000 JPG/JPEG/PNG images; 9000 total files.
+Overall image files: 18000
+Total files: 18000
+Extension counts:
+  .jpg: 18000
+Other file types: none found.
+Folder structure: dataset root contains drowsy/ and notdrowsy/; recursive scan found no additional nested folders.
+Empty folders: 0
+Pillow readability check: not run because Python/Pillow are unavailable. Windows decoder check: attempted separately, but the command did not return a result; readability status remains unverified.
+Unreadable images: undetermined.
+No resizing, normalization, rebalancing, extraction, or model training was performed.

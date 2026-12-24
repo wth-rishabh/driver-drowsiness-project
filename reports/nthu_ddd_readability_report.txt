@@ -1,0 +1,25 @@
+NTHU-DDD Image Readability Report
+
+Dataset folder: data\original\nthu-ddd\archive\NTHU-DDD
+Image types checked: JPG, JPEG, and PNG (including nested folders)
+Readability check: Pillow opened each image and decoded all pixels
+Images modified: No
+
+Class: drowsy
+  Total image files checked: 9000
+  Readable images: 9000
+  Unreadable images: 0
+  Errors recorded: 0
+  Error details: None
+
+Class: notdrowsy
+  Total image files checked: 9000
+  Readable images: 9000
+  Unreadable images: 0
+  Errors recorded: 0
+  Error details: None
+
+Overall totals
+  Total image files checked: 18000
+  Readable images: 18000
+  Unreadable images: 0

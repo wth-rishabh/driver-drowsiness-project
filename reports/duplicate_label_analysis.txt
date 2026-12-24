@@ -1,0 +1,287 @@
+﻿MRL Eye Dataset Duplicate Label Analysis
+
+Purpose: Compare metadata labels for the 38 groups of byte-identical images listed in duplicate_image_report.txt.
+Method: Each archive path was matched exactly (after slash normalization) to one image_path row in mrl_metadata.csv. Values below use the named categorical columns. A field agrees when both rows have the same value; it conflicts when they differ.
+
+Groups checked: 38; files checked: 76.
+Path check: every listed path matched exactly one CSV row.
+
+Conflict counts (number of groups with differing values):
+  eye_state: 0 of 38 groups
+  gender: 0 of 38 groups
+  glasses: 33 of 38 groups
+  reflections: 0 of 38 groups
+  lighting: 0 of 38 groups
+  sensor_id: 0 of 38 groups
+  subject_id: 0 of 38 groups
+
+Conflicting eye-state labels: 0 groups.
+
+Group-level classification (each duplicate group counted once):
+  Groups with a glasses conflict: 33
+  Groups with no conflicts in any of the seven fields: 5
+  Total groups classified: 38 of 38.
+
+Group 1:
+  Filename: mrlEyes_2018_01/s0013/s0013_02830_0_1_0_0_0_01.png
+  Filename: mrlEyes_2018_01/s0013/s0013_03596_0_1_1_0_0_01.png
+  Agree: eye_state=closed, gender=woman, reflections=none, lighting=bad, sensor_id=RealSense, subject_id=s0013
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0013/s0013_02830_0_1_0_0_0_01.png | mrlEyes_2018_01/s0013/s0013_03596_0_1_1_0_0_01.png
+
+Group 2:
+  Filename: mrlEyes_2018_01/s0013/s0013_02433_0_1_0_0_0_01.png
+  Filename: mrlEyes_2018_01/s0013/s0013_03544_0_1_1_0_0_01.png
+  Agree: eye_state=closed, gender=woman, reflections=none, lighting=bad, sensor_id=RealSense, subject_id=s0013
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0013/s0013_02433_0_1_0_0_0_01.png | mrlEyes_2018_01/s0013/s0013_03544_0_1_1_0_0_01.png
+
+Group 3:
+  Filename: mrlEyes_2018_01/s0012/s0012_00704_0_0_0_0_0_01.png
+  Filename: mrlEyes_2018_01/s0012/s0012_04519_0_0_1_0_0_01.png
+  Agree: eye_state=closed, gender=man, reflections=none, lighting=bad, sensor_id=RealSense, subject_id=s0012
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0012/s0012_00704_0_0_0_0_0_01.png | mrlEyes_2018_01/s0012/s0012_04519_0_0_1_0_0_01.png
+
+Group 4:
+  Filename: mrlEyes_2018_01/s0021/s0021_00642_0_1_1_0_0_01.png
+  Filename: mrlEyes_2018_01/s0021/s0021_00916_0_1_1_0_0_01.png
+  Agree: eye_state=closed, gender=woman, glasses=yes, reflections=none, lighting=bad, sensor_id=RealSense, subject_id=s0021
+  Differ: none
+
+Group 5:
+  Filename: mrlEyes_2018_01/s0013/s0013_00343_0_0_0_0_0_01.png
+  Filename: mrlEyes_2018_01/s0013/s0013_03001_0_0_1_0_0_01.png
+  Agree: eye_state=closed, gender=man, reflections=none, lighting=bad, sensor_id=RealSense, subject_id=s0013
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0013/s0013_00343_0_0_0_0_0_01.png | mrlEyes_2018_01/s0013/s0013_03001_0_0_1_0_0_01.png
+
+Group 6:
+  Filename: mrlEyes_2018_01/s0013/s0013_02308_0_1_0_0_0_01.png
+  Filename: mrlEyes_2018_01/s0013/s0013_03532_0_1_1_0_0_01.png
+  Agree: eye_state=closed, gender=woman, reflections=none, lighting=bad, sensor_id=RealSense, subject_id=s0013
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0013/s0013_02308_0_1_0_0_0_01.png | mrlEyes_2018_01/s0013/s0013_03532_0_1_1_0_0_01.png
+
+Group 7:
+  Filename: mrlEyes_2018_01/s0013/s0013_02684_0_1_0_0_0_01.png
+  Filename: mrlEyes_2018_01/s0013/s0013_03572_0_1_1_0_0_01.png
+  Agree: eye_state=closed, gender=woman, reflections=none, lighting=bad, sensor_id=RealSense, subject_id=s0013
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0013/s0013_02684_0_1_0_0_0_01.png | mrlEyes_2018_01/s0013/s0013_03572_0_1_1_0_0_01.png
+
+Group 8:
+  Filename: mrlEyes_2018_01/s0013/s0013_02805_0_1_0_0_0_01.png
+  Filename: mrlEyes_2018_01/s0013/s0013_03595_0_1_1_0_0_01.png
+  Agree: eye_state=closed, gender=woman, reflections=none, lighting=bad, sensor_id=RealSense, subject_id=s0013
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0013/s0013_02805_0_1_0_0_0_01.png | mrlEyes_2018_01/s0013/s0013_03595_0_1_1_0_0_01.png
+
+Group 9:
+  Filename: mrlEyes_2018_01/s0013/s0013_02237_0_1_0_0_0_01.png
+  Filename: mrlEyes_2018_01/s0013/s0013_03526_0_1_1_0_0_01.png
+  Agree: eye_state=closed, gender=woman, reflections=none, lighting=bad, sensor_id=RealSense, subject_id=s0013
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0013/s0013_02237_0_1_0_0_0_01.png | mrlEyes_2018_01/s0013/s0013_03526_0_1_1_0_0_01.png
+
+Group 10:
+  Filename: mrlEyes_2018_01/s0029/s0029_00097_0_0_0_0_0_01.png
+  Filename: mrlEyes_2018_01/s0029/s0029_00099_0_0_0_0_0_01.png
+  Agree: eye_state=closed, gender=man, glasses=no, reflections=none, lighting=bad, sensor_id=RealSense, subject_id=s0029
+  Differ: none
+
+Group 11:
+  Filename: mrlEyes_2018_01/s0013/s0013_01857_0_1_0_1_0_01.png
+  Filename: mrlEyes_2018_01/s0013/s0013_03469_0_1_1_1_0_01.png
+  Agree: eye_state=closed, gender=woman, reflections=small, lighting=bad, sensor_id=RealSense, subject_id=s0013
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0013/s0013_01857_0_1_0_1_0_01.png | mrlEyes_2018_01/s0013/s0013_03469_0_1_1_1_0_01.png
+
+Group 12:
+  Filename: mrlEyes_2018_01/s0029/s0029_00098_0_0_0_0_0_01.png
+  Filename: mrlEyes_2018_01/s0029/s0029_00100_0_0_0_0_0_01.png
+  Agree: eye_state=closed, gender=man, glasses=no, reflections=none, lighting=bad, sensor_id=RealSense, subject_id=s0029
+  Differ: none
+
+Group 13:
+  Filename: mrlEyes_2018_01/s0013/s0013_01788_0_1_0_0_0_01.png
+  Filename: mrlEyes_2018_01/s0013/s0013_03435_0_1_1_0_0_01.png
+  Agree: eye_state=closed, gender=woman, reflections=none, lighting=bad, sensor_id=RealSense, subject_id=s0013
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0013/s0013_01788_0_1_0_0_0_01.png | mrlEyes_2018_01/s0013/s0013_03435_0_1_1_0_0_01.png
+
+Group 14:
+  Filename: mrlEyes_2018_01/s0013/s0013_01875_0_1_0_1_0_01.png
+  Filename: mrlEyes_2018_01/s0013/s0013_03474_0_1_1_1_0_01.png
+  Agree: eye_state=closed, gender=woman, reflections=small, lighting=bad, sensor_id=RealSense, subject_id=s0013
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0013/s0013_01875_0_1_0_1_0_01.png | mrlEyes_2018_01/s0013/s0013_03474_0_1_1_1_0_01.png
+
+Group 15:
+  Filename: mrlEyes_2018_01/s0015/s0015_00368_0_0_0_0_1_01.png
+  Filename: mrlEyes_2018_01/s0015/s0015_00975_0_0_1_0_1_01.png
+  Agree: eye_state=closed, gender=man, reflections=none, lighting=good, sensor_id=RealSense, subject_id=s0015
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0015/s0015_00368_0_0_0_0_1_01.png | mrlEyes_2018_01/s0015/s0015_00975_0_0_1_0_1_01.png
+
+Group 16:
+  Filename: mrlEyes_2018_01/s0013/s0013_02738_0_1_0_1_0_01.png
+  Filename: mrlEyes_2018_01/s0013/s0013_03583_0_1_1_1_0_01.png
+  Agree: eye_state=closed, gender=woman, reflections=small, lighting=bad, sensor_id=RealSense, subject_id=s0013
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0013/s0013_02738_0_1_0_1_0_01.png | mrlEyes_2018_01/s0013/s0013_03583_0_1_1_1_0_01.png
+
+Group 17:
+  Filename: mrlEyes_2018_01/s0016/s0016_00424_1_0_0_0_0_01.png
+  Filename: mrlEyes_2018_01/s0016/s0016_01822_1_0_1_0_0_01.png
+  Agree: eye_state=open, gender=man, reflections=none, lighting=bad, sensor_id=RealSense, subject_id=s0016
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0016/s0016_00424_1_0_0_0_0_01.png | mrlEyes_2018_01/s0016/s0016_01822_1_0_1_0_0_01.png
+
+Group 18:
+  Filename: mrlEyes_2018_01/s0013/s0013_02678_0_1_0_0_0_01.png
+  Filename: mrlEyes_2018_01/s0013/s0013_03561_0_1_1_0_0_01.png
+  Agree: eye_state=closed, gender=woman, reflections=none, lighting=bad, sensor_id=RealSense, subject_id=s0013
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0013/s0013_02678_0_1_0_0_0_01.png | mrlEyes_2018_01/s0013/s0013_03561_0_1_1_0_0_01.png
+
+Group 19:
+  Filename: mrlEyes_2018_01/s0021/s0021_00703_0_1_1_0_0_01.png
+  Filename: mrlEyes_2018_01/s0021/s0021_00921_0_1_1_0_0_01.png
+  Agree: eye_state=closed, gender=woman, glasses=yes, reflections=none, lighting=bad, sensor_id=RealSense, subject_id=s0021
+  Differ: none
+
+Group 20:
+  Filename: mrlEyes_2018_01/s0013/s0013_00363_0_0_0_0_0_01.png
+  Filename: mrlEyes_2018_01/s0013/s0013_03082_0_0_1_0_0_01.png
+  Agree: eye_state=closed, gender=man, reflections=none, lighting=bad, sensor_id=RealSense, subject_id=s0013
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0013/s0013_00363_0_0_0_0_0_01.png | mrlEyes_2018_01/s0013/s0013_03082_0_0_1_0_0_01.png
+
+Group 21:
+  Filename: mrlEyes_2018_01/s0016/s0016_00410_1_0_0_0_1_01.png
+  Filename: mrlEyes_2018_01/s0016/s0016_01793_1_0_1_0_1_01.png
+  Agree: eye_state=open, gender=man, reflections=none, lighting=good, sensor_id=RealSense, subject_id=s0016
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0016/s0016_00410_1_0_0_0_1_01.png | mrlEyes_2018_01/s0016/s0016_01793_1_0_1_0_1_01.png
+
+Group 22:
+  Filename: mrlEyes_2018_01/s0013/s0013_02844_0_1_0_0_0_01.png
+  Filename: mrlEyes_2018_01/s0013/s0013_03597_0_1_1_0_0_01.png
+  Agree: eye_state=closed, gender=woman, reflections=none, lighting=bad, sensor_id=RealSense, subject_id=s0013
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0013/s0013_02844_0_1_0_0_0_01.png | mrlEyes_2018_01/s0013/s0013_03597_0_1_1_0_0_01.png
+
+Group 23:
+  Filename: mrlEyes_2018_01/s0013/s0013_01835_0_1_0_1_0_01.png
+  Filename: mrlEyes_2018_01/s0013/s0013_03457_0_1_1_1_0_01.png
+  Agree: eye_state=closed, gender=woman, reflections=small, lighting=bad, sensor_id=RealSense, subject_id=s0013
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0013/s0013_01835_0_1_0_1_0_01.png | mrlEyes_2018_01/s0013/s0013_03457_0_1_1_1_0_01.png
+
+Group 24:
+  Filename: mrlEyes_2018_01/s0013/s0013_02674_0_1_0_0_0_01.png
+  Filename: mrlEyes_2018_01/s0013/s0013_03560_0_1_1_0_0_01.png
+  Agree: eye_state=closed, gender=woman, reflections=none, lighting=bad, sensor_id=RealSense, subject_id=s0013
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0013/s0013_02674_0_1_0_0_0_01.png | mrlEyes_2018_01/s0013/s0013_03560_0_1_1_0_0_01.png
+
+Group 25:
+  Filename: mrlEyes_2018_01/s0016/s0016_00422_1_0_0_0_0_01.png
+  Filename: mrlEyes_2018_01/s0016/s0016_01820_1_0_1_0_0_01.png
+  Agree: eye_state=open, gender=man, reflections=none, lighting=bad, sensor_id=RealSense, subject_id=s0016
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0016/s0016_00422_1_0_0_0_0_01.png | mrlEyes_2018_01/s0016/s0016_01820_1_0_1_0_0_01.png
+
+Group 26:
+  Filename: mrlEyes_2018_01/s0013/s0013_02512_0_1_0_1_0_01.png
+  Filename: mrlEyes_2018_01/s0013/s0013_03549_0_1_1_1_0_01.png
+  Agree: eye_state=closed, gender=woman, reflections=small, lighting=bad, sensor_id=RealSense, subject_id=s0013
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0013/s0013_02512_0_1_0_1_0_01.png | mrlEyes_2018_01/s0013/s0013_03549_0_1_1_1_0_01.png
+
+Group 27:
+  Filename: mrlEyes_2018_01/s0013/s0013_02970_0_1_0_1_0_01.png
+  Filename: mrlEyes_2018_01/s0013/s0013_03604_0_1_1_1_0_01.png
+  Agree: eye_state=closed, gender=woman, reflections=small, lighting=bad, sensor_id=RealSense, subject_id=s0013
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0013/s0013_02970_0_1_0_1_0_01.png | mrlEyes_2018_01/s0013/s0013_03604_0_1_1_1_0_01.png
+
+Group 28:
+  Filename: mrlEyes_2018_01/s0013/s0013_02867_0_1_0_0_0_01.png
+  Filename: mrlEyes_2018_01/s0013/s0013_03601_0_1_1_0_0_01.png
+  Agree: eye_state=closed, gender=woman, reflections=none, lighting=bad, sensor_id=RealSense, subject_id=s0013
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0013/s0013_02867_0_1_0_0_0_01.png | mrlEyes_2018_01/s0013/s0013_03601_0_1_1_0_0_01.png
+
+Group 29:
+  Filename: mrlEyes_2018_01/s0013/s0013_00429_0_0_0_0_0_01.png
+  Filename: mrlEyes_2018_01/s0013/s0013_03097_0_0_1_0_0_01.png
+  Agree: eye_state=closed, gender=man, reflections=none, lighting=bad, sensor_id=RealSense, subject_id=s0013
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0013/s0013_00429_0_0_0_0_0_01.png | mrlEyes_2018_01/s0013/s0013_03097_0_0_1_0_0_01.png
+
+Group 30:
+  Filename: mrlEyes_2018_01/s0013/s0013_01789_0_1_0_0_0_01.png
+  Filename: mrlEyes_2018_01/s0013/s0013_03437_0_1_1_0_0_01.png
+  Agree: eye_state=closed, gender=woman, reflections=none, lighting=bad, sensor_id=RealSense, subject_id=s0013
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0013/s0013_01789_0_1_0_0_0_01.png | mrlEyes_2018_01/s0013/s0013_03437_0_1_1_0_0_01.png
+
+Group 31:
+  Filename: mrlEyes_2018_01/s0013/s0013_01855_0_1_0_1_0_01.png
+  Filename: mrlEyes_2018_01/s0013/s0013_03468_0_1_1_1_0_01.png
+  Agree: eye_state=closed, gender=woman, reflections=small, lighting=bad, sensor_id=RealSense, subject_id=s0013
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0013/s0013_01855_0_1_0_1_0_01.png | mrlEyes_2018_01/s0013/s0013_03468_0_1_1_1_0_01.png
+
+Group 32:
+  Filename: mrlEyes_2018_01/s0013/s0013_00354_0_0_0_0_0_01.png
+  Filename: mrlEyes_2018_01/s0013/s0013_03049_0_0_1_0_0_01.png
+  Agree: eye_state=closed, gender=man, reflections=none, lighting=bad, sensor_id=RealSense, subject_id=s0013
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0013/s0013_00354_0_0_0_0_0_01.png | mrlEyes_2018_01/s0013/s0013_03049_0_0_1_0_0_01.png
+
+Group 33:
+  Filename: mrlEyes_2018_01/s0013/s0013_02682_0_1_0_0_0_01.png
+  Filename: mrlEyes_2018_01/s0013/s0013_03566_0_1_1_0_0_01.png
+  Agree: eye_state=closed, gender=woman, reflections=none, lighting=bad, sensor_id=RealSense, subject_id=s0013
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0013/s0013_02682_0_1_0_0_0_01.png | mrlEyes_2018_01/s0013/s0013_03566_0_1_1_0_0_01.png
+
+Group 34:
+  Filename: mrlEyes_2018_01/s0013/s0013_01790_0_1_0_0_0_01.png
+  Filename: mrlEyes_2018_01/s0013/s0013_03445_0_1_1_0_0_01.png
+  Agree: eye_state=closed, gender=woman, reflections=none, lighting=bad, sensor_id=RealSense, subject_id=s0013
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0013/s0013_01790_0_1_0_0_0_01.png | mrlEyes_2018_01/s0013/s0013_03445_0_1_1_0_0_01.png
+
+Group 35:
+  Filename: mrlEyes_2018_01/s0013/s0013_02742_0_1_0_0_0_01.png
+  Filename: mrlEyes_2018_01/s0013/s0013_03592_0_1_1_0_0_01.png
+  Agree: eye_state=closed, gender=woman, reflections=none, lighting=bad, sensor_id=RealSense, subject_id=s0013
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0013/s0013_02742_0_1_0_0_0_01.png | mrlEyes_2018_01/s0013/s0013_03592_0_1_1_0_0_01.png
+
+Group 36:
+  Filename: mrlEyes_2018_01/s0021/s0021_00898_0_1_1_0_0_01.png
+  Filename: mrlEyes_2018_01/s0021/s0021_00953_0_1_1_0_0_01.png
+  Agree: eye_state=closed, gender=woman, glasses=yes, reflections=none, lighting=bad, sensor_id=RealSense, subject_id=s0021
+  Differ: none
+
+Group 37:
+  Filename: mrlEyes_2018_01/s0013/s0013_02394_0_1_0_0_0_01.png
+  Filename: mrlEyes_2018_01/s0013/s0013_03541_0_1_1_0_0_01.png
+  Agree: eye_state=closed, gender=woman, reflections=none, lighting=bad, sensor_id=RealSense, subject_id=s0013
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0013/s0013_02394_0_1_0_0_0_01.png | mrlEyes_2018_01/s0013/s0013_03541_0_1_1_0_0_01.png
+
+Group 38:
+  Filename: mrlEyes_2018_01/s0016/s0016_00450_1_0_0_0_0_01.png
+  Filename: mrlEyes_2018_01/s0016/s0016_01832_1_0_1_0_0_01.png
+  Agree: eye_state=open, gender=man, reflections=none, lighting=bad, sensor_id=RealSense, subject_id=s0016
+  Differ: glasses=no vs yes
+  Conflict filenames: mrlEyes_2018_01/s0016/s0016_00450_1_0_0_0_0_01.png | mrlEyes_2018_01/s0016/s0016_01832_1_0_1_0_0_01.png
+
+Beginner note: These are identical image files whose metadata records may agree on some labels and differ on others. A conflict means the CSV assigns different values to the same duplicate image content; this report describes the discrepancy and does not decide which value is correct.
+

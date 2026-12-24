@@ -1,0 +1,110 @@
+UTA-RLDD Label List Audit
+
+Archive: data\original\uta-rldd\archive (1).zip
+Total image paths in ZIP: 11,787
+Duplicate image path groups in ZIP listing: 0
+Extra duplicate image entries in ZIP listing: 0
+Method: ZIP member names and label-list text only; no extraction or image decoding.
+Numeric label meanings are not inferred.
+Duplicate ZIP image path examples: none.
+
+Split: train
+  Root-level train.txt: present
+  Image paths listed (image-path fields): 6,384
+  Unique listed image paths: 6,384
+  Duplicate entries beyond first occurrence: 0
+  Paths with duplicate entries: 0
+  Listed paths not found as image entries in ZIP: 0
+  ZIP images missing from this split's label list: 2,670
+    Sample paths (up to 20):
+      train/active/0.jpg
+      train/active/00.jpg
+      train/active/11.jpg
+      train/active/14.jpg
+      train/active/15.jpg
+      train/active/16.jpg
+      train/active/17.jpg
+      train/active/2.jpg
+      train/active/22.jpg
+      train/active/23.jpg
+      train/active/25.jpg
+      train/active/26.jpg
+      train/active/28.jpg
+      train/active/29.jpg
+      train/active/3.jpg
+      train/active/31.jpg
+      train/active/32.jpg
+      train/active/33.jpg
+      train/active/38.jpg
+      train/active/39.jpg
+      ... 2,650 more
+  Numeric labels grouped by path class folder:
+    active: 0: 3,192
+    fatigue: 1: 3,192
+  Class-folder and numeric-label pattern:
+    No numeric value was observed under both class folders; label meanings remain unassigned.
+  Paths assigned multiple numeric labels: 0
+  Malformed non-empty label lines: 0
+  Lines with non-numeric labels: 0
+  Listed image paths without an exact split/class/filename structure: 0
+
+Split: val
+  Root-level val.txt: present
+  Image paths listed (image-path fields): 1,715
+  Unique listed image paths: 1,715
+  Duplicate entries beyond first occurrence: 0
+  Paths with duplicate entries: 0
+  Listed paths not found as image entries in ZIP: 0
+  ZIP images missing from this split's label list: 109
+    Sample paths (up to 20):
+      val/fatigue/image_10005_(2).jpg
+      val/fatigue/image_10121_(2).jpg
+      val/fatigue/image_10237_(2).jpg
+      val/fatigue/image_10266_(2).jpg
+      val/fatigue/image_10440_(2).jpg
+      val/fatigue/image_10498_(2).jpg
+      val/fatigue/image_10788_(2).jpg
+      val/fatigue/image_11513_(2).jpg
+      val/fatigue/image_11571_(2).jpg
+      val/fatigue/image_11629_(2).jpg
+      val/fatigue/image_12093_(2).jpg
+      val/fatigue/image_1230_(3).jpg
+      val/fatigue/image_12528_(2).jpg
+      val/fatigue/image_12934_(2).jpg
+      val/fatigue/image_1320_(7).jpg
+      val/fatigue/image_1350_(4).jpg
+      val/fatigue/image_1380_(2).jpg
+      val/fatigue/image_1410_(2).jpg
+      val/fatigue/image_1410_(5).jpg
+      val/fatigue/image_1440_(3).jpg
+      ... 89 more
+  Numeric labels grouped by path class folder:
+    active: 0: 912
+    fatigue: 1: 803
+  Class-folder and numeric-label pattern:
+    No numeric value was observed under both class folders; label meanings remain unassigned.
+  Paths assigned multiple numeric labels: 0
+  Malformed non-empty label lines: 0
+  Lines with non-numeric labels: 0
+  Listed image paths without an exact split/class/filename structure: 0
+
+Split: test
+  Root-level test.txt: present
+  Image paths listed (image-path fields): 909
+  Unique listed image paths: 909
+  Duplicate entries beyond first occurrence: 0
+  Paths with duplicate entries: 0
+  Listed paths not found as image entries in ZIP: 0
+  ZIP images missing from this split's label list: 0
+  Numeric labels grouped by path class folder:
+    active: 0: 456
+    fatigue: 1: 453
+  Class-folder and numeric-label pattern:
+    No numeric value was observed under both class folders; label meanings remain unassigned.
+  Paths assigned multiple numeric labels: 0
+  Malformed non-empty label lines: 0
+  Lines with non-numeric labels: 0
+  Listed image paths without an exact split/class/filename structure: 0
+
+Paths listed in more than one split:
+  Unique paths appearing across multiple splits: 0

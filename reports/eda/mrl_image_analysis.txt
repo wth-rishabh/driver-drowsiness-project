@@ -1,0 +1,175 @@
+MRL EYE IMAGE ANALYSIS
+============================================================================
+
+Manifest image records loaded: 84,898
+Unique subjects with IDs: 37
+Records with unknown/missing eye_state: 0
+
+ORIGINAL IMAGE DIMENSIONS AND ASPECT RATIO
+----------------------------------------------------------------------------
+Width (pixels): n=84,898; mean=93.3720; std=25.4718; min=52.0000; Q1=75.0000; median=87.0000; Q3=107.0000; max=299.0000
+Height (pixels): n=84,898; mean=93.3720; std=25.4718; min=52.0000; Q1=75.0000; median=87.0000; Q3=107.0000; max=299.0000
+Aspect ratio (width / height): n=84,898; mean=1.0000; std=0.0000; min=1.0000; Q1=1.0000; median=1.0000; Q3=1.0000; max=1.0000
+Distinct original dimension pairs: 236.
+Most common width x height pairs (count):
+  84 x 84: 2,072
+  86 x 86: 1,961
+  82 x 82: 1,913
+  83 x 83: 1,893
+  85 x 85: 1,834
+  87 x 87: 1,814
+  80 x 80: 1,794
+  81 x 81: 1,778
+  88 x 88: 1,732
+  67 x 67: 1,662
+  68 x 68: 1,653
+  78 x 78: 1,646
+  69 x 69: 1,643
+  70 x 70: 1,634
+  72 x 72: 1,623
+
+DIMENSIONS BY SPLIT AND EYE STATE
+----------------------------------------------------------------------------
+split | eye_state | rows | valid dimensions | width mean/median | height mean/median | aspect mean/median
+train | open | 11,905 | 11,905 | 76.91/74.00 | 76.91/74.00 | 1.00/1.00
+train | closed | 46,283 | 46,283 | 95.12/89.00 | 95.12/89.00 | 1.00/1.00
+train | (other/missing) | 0 | 0 | n/a | n/a | n/a
+val | open | 3,627 | 3,627 | 143.00/139.00 | 143.00/139.00 | 1.00/1.00
+val | closed | 9,248 | 9,248 | 93.07/93.00 | 93.07/93.00 | 1.00/1.00
+val | (other/missing) | 0 | 0 | n/a | n/a | n/a
+test | open | 6,193 | 6,193 | 76.06/75.00 | 76.06/75.00 | 1.00/1.00
+test | closed | 7,642 | 7,642 | 99.27/95.00 | 99.27/95.00 | 1.00/1.00
+test | (other/missing) | 0 | 0 | n/a | n/a | n/a
+
+IMAGE RESOLUTION AND CLASS DIFFERENCES
+----------------------------------------------------------------------------
+Pixel area is width x height; summaries use valid positive dimensions.
+open: width: n=21,725; mean=87.7041; std=31.3268; min=56.0000; Q1=70.0000; median=77.0000; Q3=89.0000; max=299.0000
+  height: n=21,725; mean=87.7041; std=31.3268; min=56.0000; Q1=70.0000; median=77.0000; Q3=89.0000; max=299.0000
+  pixel area: n=21,725; mean=8673.3302; std=8216.4415; min=3136.0000; Q1=4900.0000; median=5929.0000; Q3=7921.0000; max=89401.0000
+closed: width: n=63,173; mean=95.3211; std=22.7950; min=52.0000; Q1=79.0000; median=91.0000; Q3=110.0000; max=233.0000
+  height: n=63,173; mean=95.3211; std=22.7950; min=52.0000; Q1=79.0000; median=91.0000; Q3=110.0000; max=233.0000
+  pixel area: n=63,173; mean=9605.7204; std=4810.0297; min=2704.0000; Q1=6241.0000; median=8281.0000; Q3=12100.0000; max=54289.0000
+(other/missing): width: No valid values.
+  height: No valid values.
+  pixel area: No valid values.
+Descriptive class comparison (open minus closed; no causal inference):
+  width: mean difference=-7.6170; median difference=-14.0000; open n=21,725, closed n=63,173.
+  height: mean difference=-7.6170; median difference=-14.0000; open n=21,725, closed n=63,173.
+  aspect_ratio: mean difference=0.0000; median difference=0.0000; open n=21,725, closed n=63,173.
+  pixel_area: mean difference=-932.3902; median difference=-2352.0000; open n=21,725, closed n=63,173.
+
+SUBJECT-WISE CLASS ANALYSIS
+----------------------------------------------------------------------------
+Subjects with both classes: 0
+Subjects with only open-eye images: 5
+Subjects with only closed-eye images: 32
+Subjects with neither recognized class: 0
+
+All subjects: subject_id | open | closed | other | composition
+  s0001 | 0 | 3242 | 0 | Closed only
+  s0002 | 0 | 1114 | 0 | Closed only
+  s0003 | 0 | 679 | 0 | Closed only
+  s0004 | 0 | 1069 | 0 | Closed only
+  s0005 | 0 | 736 | 0 | Closed only
+  s0006 | 0 | 1012 | 0 | Closed only
+  s0007 | 0 | 624 | 0 | Closed only
+  s0008 | 0 | 832 | 0 | Closed only
+  s0009 | 0 | 387 | 0 | Closed only
+  s0010 | 0 | 399 | 0 | Closed only
+  s0011 | 0 | 1648 | 0 | Closed only
+  s0012 | 0 | 8728 | 0 | Closed only
+  s0013 | 0 | 3605 | 0 | Closed only
+  s0014 | 0 | 8884 | 0 | Closed only
+  s0015 | 0 | 1132 | 0 | Closed only
+  s0016 | 1889 | 0 | 0 | Open only
+  s0017 | 1648 | 0 | 0 | Open only
+  s0018 | 0 | 4410 | 0 | Closed only
+  s0019 | 0 | 6175 | 0 | Closed only
+  s0020 | 0 | 704 | 0 | Closed only
+  s0021 | 0 | 987 | 0 | Closed only
+  s0022 | 0 | 382 | 0 | Closed only
+  s0023 | 0 | 522 | 0 | Closed only
+  s0024 | 0 | 752 | 0 | Closed only
+  s0025 | 0 | 1502 | 0 | Closed only
+  s0026 | 0 | 1246 | 0 | Closed only
+  s0027 | 0 | 665 | 0 | Closed only
+  s0028 | 0 | 736 | 0 | Closed only
+  s0029 | 0 | 1393 | 0 | Closed only
+  s0030 | 0 | 1384 | 0 | Closed only
+  s0031 | 1738 | 0 | 0 | Open only
+  s0032 | 0 | 6162 | 0 | Closed only
+  s0033 | 0 | 681 | 0 | Closed only
+  s0034 | 0 | 739 | 0 | Closed only
+  s0035 | 0 | 642 | 0 | Closed only
+  s0036 | 6193 | 0 | 0 | Open only
+  s0037 | 10257 | 0 | 0 | Open only
+
+SUBJECT CLASS COMPOSITION BY SPLIT
+----------------------------------------------------------------------------
+train: subjects=21; both=0; open only=2; closed only=19; neither=0
+  subject_id | open | closed | other | composition
+  s0001 | 0 | 3242 | 0 | Closed only
+  s0002 | 0 | 1114 | 0 | Closed only
+  s0003 | 0 | 679 | 0 | Closed only
+  s0004 | 0 | 1069 | 0 | Closed only
+  s0006 | 0 | 1012 | 0 | Closed only
+  s0012 | 0 | 8728 | 0 | Closed only
+  s0014 | 0 | 8884 | 0 | Closed only
+  s0015 | 0 | 1132 | 0 | Closed only
+  s0017 | 1648 | 0 | 0 | Open only
+  s0019 | 0 | 6175 | 0 | Closed only
+  s0021 | 0 | 987 | 0 | Closed only
+  s0022 | 0 | 382 | 0 | Closed only
+  s0023 | 0 | 522 | 0 | Closed only
+  s0024 | 0 | 752 | 0 | Closed only
+  s0026 | 0 | 1246 | 0 | Closed only
+  s0029 | 0 | 1393 | 0 | Closed only
+  s0030 | 0 | 1384 | 0 | Closed only
+  s0032 | 0 | 6162 | 0 | Closed only
+  s0033 | 0 | 681 | 0 | Closed only
+  s0034 | 0 | 739 | 0 | Closed only
+  s0037 | 10257 | 0 | 0 | Open only
+val: subjects=9; both=0; open only=2; closed only=7; neither=0
+  subject_id | open | closed | other | composition
+  s0008 | 0 | 832 | 0 | Closed only
+  s0010 | 0 | 399 | 0 | Closed only
+  s0016 | 1889 | 0 | 0 | Open only
+  s0018 | 0 | 4410 | 0 | Closed only
+  s0020 | 0 | 704 | 0 | Closed only
+  s0025 | 0 | 1502 | 0 | Closed only
+  s0027 | 0 | 665 | 0 | Closed only
+  s0028 | 0 | 736 | 0 | Closed only
+  s0031 | 1738 | 0 | 0 | Open only
+test: subjects=7; both=0; open only=1; closed only=6; neither=0
+  subject_id | open | closed | other | composition
+  s0005 | 0 | 736 | 0 | Closed only
+  s0007 | 0 | 624 | 0 | Closed only
+  s0009 | 0 | 387 | 0 | Closed only
+  s0011 | 0 | 1648 | 0 | Closed only
+  s0013 | 0 | 3605 | 0 | Closed only
+  s0035 | 0 | 642 | 0 | Closed only
+  s0036 | 6193 | 0 | 0 | Open only
+
+METADATA CROSS-CHECK
+----------------------------------------------------------------------------
+Join key: normalized manifest source_path to metadata image_path.
+Manifest duplicate join keys: 0 keys across 0 records.
+Metadata duplicate join keys: 0 keys across 0 records.
+Matched records: 84,898.
+Unmatched manifest records: 0 (including duplicate-key records=0, missing-key records=0).
+Unmatched metadata records: 0 (including duplicate-key records=0, missing-key records=0).
+subject_id disagreements among matched nonmissing values: 0.
+eye_state disagreements among matched nonmissing values: 0.
+
+ISSUES AND DATA QUALITY NOTES
+----------------------------------------------------------------------------
+No missing inputs or data-quality issues were detected.
+
+OUTPUT FILES
+----------------------------------------------------------------------------
+Report: reports\eda\mrl_image_analysis.txt
+Dimension distributions: reports\eda\mrl_dimension_distributions.png
+Subject counts: reports\eda\mrl_subject_class_counts.png
+Subject counts by split: reports\eda\mrl_subject_class_counts_by_split.png
+Dataset inputs are read only; this script does not modify dataset files.

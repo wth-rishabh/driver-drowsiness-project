@@ -1,0 +1,20 @@
+UTA-RLDD Image Readability Report
+Dataset ZIP: C:\Users\rishabh\OneDrive\Documents\Driver_Drowsiness_Project\data\original\uta-rldd\archive (1).zip
+Generated: 2026-10-28T21:05:03+05:30
+
+Total readable images: 11787
+Total unreadable images: 0
+Total supported image files checked: 11787
+
+Results by split and class:
+  train/active: 5862 readable, 0 unreadable
+  train/fatigue: 3192 readable, 0 unreadable
+  val/active: 912 readable, 0 unreadable
+  val/fatigue: 912 readable, 0 unreadable
+  test/active: 456 readable, 0 unreadable
+  test/fatigue: 453 readable, 0 unreadable
+  other/other (malformed paths): 0 readable, 0 unreadable
+
+Image paths not matching split/class/filename structure: 0
+
+Unreadable images: 0

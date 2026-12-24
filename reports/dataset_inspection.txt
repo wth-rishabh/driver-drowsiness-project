@@ -1,0 +1,34 @@
+﻿MRL Eye Dataset: Safe Inspection Report
+
+Date: 2026-10-24
+Archive: data/original/mrlEyes_2018_01.zip
+
+Summary
+- ZIP found: Yes
+- ZIP left untouched: Yes. Inspection read only the archive directory listing; nothing was extracted.
+- Image files: 84,898
+- Image extensions: .png (84,898)
+- Filename labels parsed: 84,898
+- Open-eye images (eye state 1): 21,725
+- Closed-eye images (eye state 0): 63,173
+
+How to read a filename
+Example: s0001_00001_0_0_0_0_0_01.png
+The underscore-separated fields mean:
+1. s0001: subject/person ID (the participant number).
+2. 00001: image ID (an image sequence/record number).
+3. 0: eye state (0 = closed, 1 = open).
+4. 0: gender label (0 = man, 1 = woman).
+5. 0: glasses (0 = no glasses, 1 = glasses).
+6. 0: reflections (0 = none, 1 = small, 2 = big).
+7. 0: lighting (0 = bad/low lighting, 1 = good lighting).
+8. 01: sensor ID (01 = RealSense, 02 = IDS, 03 = Aptina).
+The .png ending is the image file extension.
+
+Duplicate and readability checks
+- Duplicate filenames: Not verified. Grouping all 84,898 names exceeded the available inspection run time, so no duplicate count is claimed.
+- Unreadable/corrupt images: Not verified. No images were extracted; a full decoding pass did not return a reliable result in the available run time. The ZIP member listing was readable, but that alone does not prove every image can be opened.
+
+Notes
+- Counts are based on image members listed in the ZIP and the eye-state digit in each filename.
+- This was an inspection only. No preprocessing or changes to original data were performed.

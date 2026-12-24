@@ -1,0 +1,47 @@
+MRL EYE DATASET — EXPLORATORY OVERVIEW
+================================================
+
+Total image records: 84,898
+Unique subjects: 37
+
+SPLIT SUMMARY
+------------------------------------------------
+Split               Images        Open      Closed    Subjects
+train               58,188      11,905      46,283          21
+val                 12,875       3,627       9,248           9
+test                13,835       6,193       7,642           7
+TOTAL               84,898      21,725      63,173          37
+
+CLASS PERCENTAGES WITHIN EACH SPLIT
+------------------------------------------------
+Split                         Open              Closed
+train              11,905 (20.46%)     46,283 (79.54%)
+val                 3,627 (28.17%)      9,248 (71.83%)
+test                6,193 (44.76%)      7,642 (55.24%)
+
+MISSING VALUES BY MANIFEST COLUMN
+------------------------------------------------
+Column                       Missing
+source_path                        0
+processed_path                     0
+original_filename                  0
+subject_id                         0
+eye_state                          0
+label                              0
+split                              0
+original_width                     0
+original_height                    0
+output_width                       0
+output_height                      0
+TOTAL MISSING CELLS                0
+
+DUPLICATE PATH CHECKS (across all manifests)
+------------------------------------------------
+Source paths: 0 repeated groups; 0 extra rows
+Processed paths: 0 repeated groups; 0 extra rows
+
+CONCISE DATASET SUMMARY
+------------------------------------------------
+The manifests contain 84,898 image records across 3 splits and 37 unique subjects.
+Open-eye records: 21,725; closed-eye records: 63,173.
+Duplicate path groups found — source: 0; processed: 0.

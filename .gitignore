@@ -1,0 +1,40 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Sensitive configuration
+.env
+.env.*
+!.env.example
+
+# Datasets and raw data
+data/
+
+# Large video files
+*.mp4
+*.avi
+*.mov
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Jupyter temporary checkpoints
+.ipynb_checkpoints/
+# Private manual audit records
+reports/mrl_visual_audit.csv
+# Private and internal audit reports
+reports/mrl_visual_audit.csv
+reports/mrl_visual_audit_analysis.txt
+reports/preprocessing_readiness_report.txt
+
+# Private unrelated project
+/notebooks/from flask import Flask, render_template.py

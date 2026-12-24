@@ -1,0 +1,76 @@
+UTA-RLDD ZIP Inspection Report
+
+Archive: data\original\uta-rldd\archive (1).zip
+Archive size: 2,975,061,112 bytes (2.975 GB decimal)
+Total archive entries (files and directory entries): 11,790
+File entries: 11,790
+Image files by recognized image extensions: 11,787
+Method: ZIP listing and label-list streams only; no extraction or image decoding.
+
+File counts by extension:
+  .jpg: 11,787
+  .txt: 3
+
+Top-level folders:
+  test/
+  train/
+  val/
+
+Nested folder paths (9 total):
+  test/
+  test/active/
+  test/fatigue/
+  train/
+  train/active/
+  train/fatigue/
+  val/
+  val/active/
+  val/fatigue/
+
+Image counts for expected split/class paths:
+  train/active: 5,862
+  train/fatigue: 3,192
+  val/active: 912
+  val/fatigue: 912
+  test/active: 456
+  test/fatigue: 453
+  Images matching expected structure: 11,787
+  Images outside expected split/class structure: 0
+
+Expected root-level label-list files:
+  train.txt: yes
+    Sample lines:
+      train/active/img_i_1711.jpg 0
+      train/active/img_f_1740.jpg 0
+      train/active/img_k_4710.jpg 0
+      train/active/img_h_4290.jpg 0
+      train/active/image_630.jpg 0
+    Observed numeric final-field labels (meaning not inferred):
+      0: 3,192 line(s)
+      1: 3,192 line(s)
+    Similarly named files elsewhere in archive: 0
+  val.txt: yes
+    Sample lines:
+      val/active/img_k_12930.jpg 0
+      val/active/img_i_4988.jpg 0
+      val/active/img_h_18480.jpg 0
+      val/active/img_e_14703.jpg 0
+      val/active/img_b_1711.jpg 0
+    Observed numeric final-field labels (meaning not inferred):
+      0: 912 line(s)
+      1: 803 line(s)
+    Similarly named files elsewhere in archive: 0
+  test.txt: yes
+    Sample lines:
+      test/active/img_f_3422.jpg 0
+      test/active/img_k_14550.jpg 0
+      test/active/image_1800.jpg 0
+      test/active/img_i_13891.jpg 0
+      test/active/img_h_4470.jpg 0
+    Observed numeric final-field labels (meaning not inferred):
+      0: 456 line(s)
+      1: 453 line(s)
+    Similarly named files elsewhere in archive: 0
+
+Suspicious paths: 0
+  None found.
