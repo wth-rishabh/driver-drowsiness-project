@@ -1,4 +1,5 @@
 
+
 # Python cache
 __pycache__/
 *.py[cod]
@@ -13,7 +14,7 @@ env/
 .env.*
 !.env.example
 
-# Datasets and raw data
+# Datasets and generated database
 data/
 
 # Large video files
@@ -29,12 +30,9 @@ Thumbs.db
 
 # Jupyter temporary checkpoints
 .ipynb_checkpoints/
+
 # Private manual audit records
-reports/mrl_visual_audit.csv
-# Private and internal audit reports
 reports/mrl_visual_audit.csv
 reports/mrl_visual_audit_analysis.txt
 reports/preprocessing_readiness_report.txt
 
-# Private unrelated project
-/notebooks/from flask import Flask, render_template.py
