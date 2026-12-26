@@ -1,140 +1,197 @@
-# Driver Drowsiness Detection System
 
-A computer vision-based project that aims to detect signs of driver drowsiness through facial landmarks, eye behaviour, and personalised analysis.
 
-The system is being developed to support real-time camera-based monitoring, with the goal of working on both laptop webcams and Android mobile cameras.
+# Personalized Driver Drowsiness Detection System
+
+A camera-based driver drowsiness detection application developed using **Python, MediaPipe Face Landmarker, and Eye Aspect Ratio (EAR)**. The system monitors eye movements, performs personal calibration, detects prolonged eye closure, and provides alerts to help identify possible signs of driver fatigue.
+
+This project is an academic prototype developed as part of an MSc Mathematics (Artificial Intelligence and Data Science) project.
 
 ## Project Overview
 
-Driver drowsiness can reduce attention, slow reaction time, and increase road safety risks.
+Driver fatigue can reduce attention and reaction time, increasing the risk of road accidents. This project explores a computer-vision-based approach to monitoring eye activity and identifying possible drowsiness in real time.
 
-This project explores how computer vision and machine learning techniques can be used to analyse facial features and eye movements to identify possible signs of drowsiness.
+Unlike a system that relies only on a fixed eye-closure threshold, this implementation includes a personal calibration stage to establish an individual's baseline eye measurements.
 
-The current development focuses on dataset analysis, facial landmark detection, Eye Aspect Ratio (EAR), and the development of a camera-based detection application.
+## Key Features
 
-## Objectives
+- **Real-time eye detection:** Uses MediaPipe Face Landmarker to identify facial landmarks around the eyes.
+- **Eye Aspect Ratio (EAR):** Calculates eye openness using facial landmark coordinates.
+- **Personal calibration:** Establishes a baseline for an individual user's eye measurements.
+- **Temporal analysis:** Detects prolonged eye closure instead of treating every normal blink as drowsiness.
+- **Drowsiness alerts:** Provides an alert when prolonged eye closure is detected.
+- **Camera support:** Supports laptop webcam input and an Android camera stream.
+- **Session history:** Stores session information using an SQLite database.
+- **Streamlit dashboard:** Provides an interface for running and monitoring detection sessions.
 
-- Detect facial landmarks and monitor eye regions.
-- Calculate and analyse Eye Aspect Ratio (EAR).
-- Identify eye closure patterns and possible drowsiness indicators.
-- Explore personalised detection techniques.
-- Develop a real-time camera-based monitoring application.
-- Extend the system towards Android mobile camera support.
-
-## Technology Stack
+## Technologies Used
 
 | Technology | Purpose |
 |---|---|
-| Python | Core programming |
-| OpenCV | Image and video processing |
+| Python | Main programming language |
+| OpenCV | Camera input and image processing |
 | MediaPipe | Facial landmark detection |
-| NumPy | Numerical computation |
-| Pandas | Dataset and metadata analysis |
-| Matplotlib | Data visualisation |
+| NumPy | Numerical calculations |
+| Pandas | Data handling |
 | Streamlit | Application interface |
-| Git and GitHub | Version control |
+| SQLite | Session history storage |
+
+## Detection Methodology
+
+The application follows these main steps:
+
+1. **Camera input:** Captures frames from the laptop webcam or supported Android camera stream.
+2. **Facial landmark detection:** MediaPipe identifies facial landmarks, including points around the eyes.
+3. **EAR calculation:** Calculates the Eye Aspect Ratio to estimate eye openness.
+4. **Personal calibration:** Establishes a baseline using the user's eye measurements.
+5. **Temporal analysis:** Monitors eye closure over consecutive frames.
+6. **Drowsiness detection:** Identifies prolonged eye closure while accounting for normal blinking.
+7. **Alert generation:** Triggers an alert when the configured drowsiness condition is met.
+8. **Session storage:** Saves session information for later review.
+
+### Eye Aspect Ratio (EAR)
+
+The Eye Aspect Ratio is calculated using distances between selected eye landmarks.
+
+\[
+EAR = \frac{\|P_2-P_6\|+\|P_3-P_5\|}{2\|P_1-P_4\|}
+\]
+
+Where:
+- \(P_1\) and \(P_4\) represent horizontal eye landmarks.
+- \(P_2, P_3, P_5, P_6\) represent vertical eye landmarks.
+
+A decrease in EAR generally indicates that the eye is closing.
+
+## Dataset and Preprocessing
+
+The project includes work with publicly available datasets for eye-state and driver-drowsiness research:
+
+- **MRL Eye Dataset**
+- **UTA-RLDD Dataset**
+- **NTHU-DDD Dataset**
+
+MRL dataset preprocessing and metadata generation were completed.
+
+The preprocessing inspection recorded:
+
+- Total images: 84,898
+- Open-eye images: 21,725
+- Closed-eye images: 63,173
+
+The original datasets and large processed data collections are not included in this GitHub repository. They need to be obtained separately.
+
+**Note:** The current real-time application uses MediaPipe facial landmarks and EAR-based analysis. The dataset preprocessing work is part of the broader project, not evidence of a trained CNN or YOLO model in the current application.
 
 ## Project Structure
 
 ```text
-Driver_Drowsiness_Final/
+driver-drowsiness-project/
 │
 ├── app/
 │   └── app.py
 │
-├── models/
-│   ├── README.md
-│   └── face_landmarker.task
+├── src/
+│   ├── detector.py
+│   └── database.py
 │
-├── notebooks/
-│   └── environment_test.ipynb
+├── models/
+│   ├── face_landmarker.task
+│   └── README.md
+│
+├── data/
+│   └── processed/
 │
 ├── reports/
-│   ├── Dataset inspection reports
-│   ├── Label audit reports
-│   └── EDA visualisations
-│
-├── src/
-│   ├── Dataset preprocessing
-│   ├── Facial landmark detection
-│   ├── EAR analysis
-│   └── Detection experiments
 │
 ├── requirements.txt
-├── progress.md
 ├── .gitignore
 └── README.md
 ```
 
-## Dataset and Data Analysis
+## Installation and Setup
 
-Three datasets are being investigated:
+### 1. Clone the repository
 
-1. **MRL Eye Dataset** – Eye images containing open-eye and closed-eye samples.
-2. **UTA-RLDD Dataset** – Driver images and videos associated with different alertness conditions.
-3. **NTHU-DDD Dataset** – Driver drowsiness detection dataset.
+```bash
+git clone https://github.com/wth-rishabh/driver-drowsiness-project.git
+```
 
-### Completed Dataset Inspection
+### 2. Open the project directory
 
-- Inspected dataset structure and image readability.
-- Generated metadata for the MRL Eye Dataset.
-- Performed duplicate-image analysis.
-- Conducted label-quality audits.
-- Generated exploratory data analysis reports and visualisations.
+```bash
+cd driver-drowsiness-project
+```
 
-The MRL metadata inspection identified 84,898 image entries, including 21,725 open-eye and 63,173 closed-eye entries.
+### 3. Create a virtual environment
 
-Original datasets and processed image collections are excluded from this repository.
+```bash
+python -m venv venv
+```
 
-## Detection Approach
+Activate it on Windows:
 
-The planned detection workflow includes:
+```bash
+venv\Scripts\activate
+```
 
-1. Capture frames using a camera.
-2. Detect facial landmarks using MediaPipe.
-3. Extract eye-related landmarks.
-4. Calculate Eye Aspect Ratio (EAR).
-5. Analyse eye behaviour over consecutive frames.
-6. Identify possible drowsiness indicators.
-7. Generate an alert when configured detection conditions are met.
+### 4. Install dependencies
 
-Personalised calibration and machine-learning-based improvements are areas of ongoing development.
+```bash
+pip install -r requirements.txt
+```
 
-## Current Development Status
+### 5. Run the application
 
-**Project is under active development.**
+```bash
+streamlit run app/app.py
+```
 
-| Component | Status |
-|---|---|
-| Dataset inspection | Completed |
-| Dataset quality audits | Completed |
-| MRL metadata generation | Completed |
-| Exploratory data analysis | Completed |
-| Facial landmark experiments | In progress |
-| Detection algorithm development | In progress |
-| Model training and evaluation | Pending |
-| Application improvements | In progress |
-| Android camera integration | Planned |
+The application should open in your browser.
 
-## Future Improvements
+## Testing and Current Status
 
-- Personalised drowsiness detection.
-- Improved detection accuracy and robustness.
-- Android mobile camera integration.
-- Real-time audio and visual alerts.
-- Better performance under different lighting conditions.
-- Further model training and evaluation.
+The application has been tested on a laptop environment.
+
+Functional checks include:
+
+- Camera initialization and eye detection.
+- Changes in EAR when the eyes open and close.
+- Personal calibration.
+- Normal blink handling.
+- Detection of prolonged eye closure.
+- Drowsiness alert generation.
+- Alert stopping after the eyes reopen.
+- Session stopping and history storage.
+- Detection consistency across repeated eye-closure cycles.
+
+These checks demonstrate application functionality; they should not be interpreted as a formal model-accuracy evaluation.
 
 ## Limitations
 
-This project is an academic prototype under development. It is not a certified driver safety system and should not be relied upon as a replacement for driver attention or established vehicle safety features.
+- Camera quality and lighting conditions can affect landmark detection.
+- Head movement and camera positioning may affect detection consistency.
+- Individual eye characteristics can influence EAR measurements.
+- The current implementation is an academic prototype and is not a certified vehicle safety system.
+- The application should not replace proper rest or safe driving practices.
+
+## Future Improvements
+
+- Improve detection stability under different lighting conditions.
+- Improve robustness against head movement and camera-angle changes.
+- Evaluate performance using larger and more diverse datasets.
+- Explore additional facial features and detection methods.
+- Improve mobile usability and deployment.
+- Conduct more extensive real-world testing.
 
 ## Author
 
 **Rishabh Tiwari**
 
-- GitHub: https://github.com/wth-rishabh
+MSc Mathematics – Artificial Intelligence and Data Science
+
+GitHub: [wth-rishabh](https://github.com/wth-rishabh)
 
 ---
 
-*Developed for academic and learning purposes as part of MSc Mathematics in Artificial Intelligence and Data Science.*
+*This project is developed for academic and educational purposes.*
+
